@@ -1,0 +1,734 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+
+<channel>
+	<title>Anello &amp; Partners — Notizie &amp; Pubblicazioni</title>
+	<link>https://example.com</link>
+	<description>Articoli demo del tema Anello &amp; Partners (dallo scraping anello.it).</description>
+	<pubDate>Sun, 15 Sep 2019 07:00:00 +0000</pubDate>
+	<language>it-IT</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[admin]]></wp:author_login>
+		<wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Studio Anello]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[]]></wp:author_last_name>
+	</wp:author>
+
+	<wp:category>
+		<wp:term_id>1</wp:term_id>
+		<wp:category_nicename><![CDATA[notizie]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Notizie]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>2</wp:term_id>
+		<wp:category_nicename><![CDATA[pubblicazioni]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Pubblicazioni]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>3</wp:term_id>
+		<wp:category_nicename><![CDATA[newsletter]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Newsletter]]></wp:cat_name>
+	</wp:category>
+	<item>
+		<title>Il nuovo Regolamento Terre e Rocce da Scavo – D.P.R. 13 giugno 2017, n. 120</title>
+		<link>https://www.anello.it/2019/09/15/il-nuovo-regolamento-terre-e-rocce-da-scavo-d-p-r-13-giugno-2017-n-120/</link>
+		<pubDate>Sun, 15 Sep 2019 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=301</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Il nuovo Regolamento Terre e Rocce da Scavo – D.P.R. 13 giugno 2017, n. 120</strong>, pubblicata il 2019-09-15, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-di-informazione-n11-terre.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2019-09-15).]]></excerpt:encoded>
+		<wp:post_id>301</wp:post_id>
+		<wp:post_date>2019-09-15 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2019-09-15 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>il-nuovo-regolamento-terre-e-rocce-da-scavo-d-p-r-13-giugno-2017-n-120</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Tutte le novità del decreto crescita</title>
+		<link>https://www.anello.it/2019/06/20/tutte-le-novita-del-decreto-crescita/</link>
+		<pubDate>Thu, 20 Jun 2019 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=304</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Tutte le novità del decreto crescita</strong>, pubblicata il 2019-06-20, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n.-6_2019.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2019-06-20).]]></excerpt:encoded>
+		<wp:post_id>304</wp:post_id>
+		<wp:post_date>2019-06-20 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2019-06-20 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>tutte-le-novit-del-decreto-crescita</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Regime fiscale dei piani risparmio a lungo termine (PIR)</title>
+		<link>https://www.anello.it/2019/06/19/regime-fiscale-dei-piani-risparmio-a-lungo-termine-pir/</link>
+		<pubDate>Wed, 19 Jun 2019 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=305</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Regime fiscale dei piani risparmio a lungo termine (PIR)</strong>, pubblicata il 2019-06-19, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione10.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2019-06-19).]]></excerpt:encoded>
+		<wp:post_id>305</wp:post_id>
+		<wp:post_date>2019-06-19 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2019-06-19 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>regime-fiscale-dei-piani-risparmio-a-lungo-termine-pir</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Operatività del Registro Unico Nazionale del Terzo settore</title>
+		<link>https://www.anello.it/2019/03/26/lettera-di-informazione-maggio-2019/</link>
+		<pubDate>Tue, 26 Mar 2019 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=306</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Operatività del Registro Unico Nazionale del Terzo settore</strong>, pubblicata il 2019-03-26, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n.-5-2019.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2019-03-26).]]></excerpt:encoded>
+		<wp:post_id>306</wp:post_id>
+		<wp:post_date>2019-03-26 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2019-03-26 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>operativit-del-registro-unico-nazionale-del-terzo-settore</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Legge 30/12/2018 n. 145 – Bilancio di previsione dello Stato per l'anno finanziario 2019 e bilancio pluriennale per il triennio 2019-2021</title>
+		<link>https://www.anello.it/2019/02/05/legge-30-12-2018-n-145-bilancio-di-previsione-dello-stato-per-lanno-finanziario-2019-e-bilancio-pluriennale-per-il-triennio-2019-2021/</link>
+		<pubDate>Tue, 05 Feb 2019 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=307</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Legge 30/12/2018 n. 145 – Bilancio di previsione dello Stato per l'anno finanziario 2019 e bilancio pluriennale per il triennio 2019-2021</strong>, pubblicata il 2019-02-05, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione4-2019-commentolegge136-2018.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2019-02-05).]]></excerpt:encoded>
+		<wp:post_id>307</wp:post_id>
+		<wp:post_date>2019-02-05 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2019-02-05 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>legge-30-12-2018-n-145-bilancio-di-previsione-dello-stato-per-l-anno-finanziario-2019-e-bilancio-pluriennale-per-il-triennio-2019-2021</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Obbligatorietà dell'organo di controllo nelle srl secondo il nuovo "codice delle crisi di impresa"</title>
+		<link>https://www.anello.it/2019/01/31/obbligatorieta-dellorgano-di-controllo-nelle-srl-secondo-il-nuovo-codice-delle-crisi-di-impresa/</link>
+		<pubDate>Thu, 31 Jan 2019 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=308</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Obbligatorietà dell'organo di controllo nelle srl secondo il nuovo "codice delle crisi di impresa"</strong>, pubblicata il 2019-01-31, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione3-2019.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2019-01-31).]]></excerpt:encoded>
+		<wp:post_id>308</wp:post_id>
+		<wp:post_date>2019-01-31 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2019-01-31 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>obbligatoriet-dell-organo-di-controllo-nelle-srl-secondo-il-nuovo-codice-delle-crisi-di-impresa</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>La fatturazione elettronica</title>
+		<link>https://www.anello.it/2019/01/24/la-fatturazione-elettronica/</link>
+		<pubDate>Thu, 24 Jan 2019 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=309</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>La fatturazione elettronica</strong>, pubblicata il 2019-01-24, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n.-1-2019-La-fatturazione-elettronica.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2019-01-24).]]></excerpt:encoded>
+		<wp:post_id>309</wp:post_id>
+		<wp:post_date>2019-01-24 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2019-01-24 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>la-fatturazione-elettronica</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>D.L. 23 ottobre 2018 n. 119 convertito in Legge 17 dicembre 2018 n. 136</title>
+		<link>https://www.anello.it/2018/10/23/commento-legge-n-136-2018/</link>
+		<pubDate>Tue, 23 Oct 2018 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=310</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>D.L. 23 ottobre 2018 n. 119 convertito in Legge 17 dicembre 2018 n. 136</strong>, pubblicata il 2018-10-23, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n.-2-2019-commento-legge-n.-136-2018.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2018-10-23).]]></excerpt:encoded>
+		<wp:post_id>310</wp:post_id>
+		<wp:post_date>2018-10-23 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2018-10-23 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>d-l-23-ottobre-2018-n-119-convertito-in-legge-17-dicembre-2018-n-136</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Legge 27-12-2017 n.205 (Legge di bilancio 2018)</title>
+		<link>https://www.anello.it/2018/01/03/legge-di-stabilita-2018/</link>
+		<pubDate>Wed, 03 Jan 2018 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=311</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Legge 27-12-2017 n.205 (Legge di bilancio 2018)</strong>, pubblicata il 2018-01-03, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-2018-n.-1-Legge-stabilita'-1.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2018-01-03).]]></excerpt:encoded>
+		<wp:post_id>311</wp:post_id>
+		<wp:post_date>2018-01-03 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2018-01-03 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>legge-27-12-2017-n-205-legge-di-bilancio-2018</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Novità in materia di Non Performing Loan</title>
+		<link>https://www.anello.it/2017/06/20/novita-in-materia-di-non-performing-loan/</link>
+		<pubDate>Tue, 20 Jun 2017 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=312</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Novità in materia di Non Performing Loan</strong>, pubblicata il 2017-06-20, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-di-informazione-n.-9-Novita'-in-materia-di-non-performing-loan.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-06-20).]]></excerpt:encoded>
+		<wp:post_id>312</wp:post_id>
+		<wp:post_date>2017-06-20 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-06-20 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>novit-in-materia-di-non-performing-loan</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Legge 27-12-2017 n.205 (Legge di bilancio 2018) — Regime fiscale dei piani a lungo termine</title>
+		<link>https://www.anello.it/2017/06/19/regime-fiscale-dei-piani-a-lungo-termine/</link>
+		<pubDate>Mon, 19 Jun 2017 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=313</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Legge 27-12-2017 n.205 (Legge di bilancio 2018) — Regime fiscale dei piani a lungo termine</strong>, pubblicata il 2017-06-19, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n.-10.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-06-19).]]></excerpt:encoded>
+		<wp:post_id>313</wp:post_id>
+		<wp:post_date>2017-06-19 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-06-19 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>legge-27-12-2017-n-205-legge-di-bilancio-2018-regime-fiscale-dei-piani-a-lungo-termine</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Bail in. Previdenza complementare e Previdenza obbligatoria</title>
+		<link>https://www.anello.it/2017/06/07/bail-in-previdenza-complementare-e-previdenza-obbligatoria/</link>
+		<pubDate>Wed, 07 Jun 2017 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=314</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Bail in. Previdenza complementare e Previdenza obbligatoria</strong>, pubblicata il 2017-06-07, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n8-Bail.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-06-07).]]></excerpt:encoded>
+		<wp:post_id>314</wp:post_id>
+		<wp:post_date>2017-06-07 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-06-07 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>bail-in-previdenza-complementare-e-previdenza-obbligatoria</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Imposta sulle transazioni finanziarie – recente Provvedimento n. 47944 dell'Agenzia delle entrate</title>
+		<link>https://www.anello.it/2017/05/11/imposta-sulle-transazioni-finanziarie-recente-provvedimento-n-47944-dellagenzia-delle-entrate/</link>
+		<pubDate>Thu, 11 May 2017 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=315</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Imposta sulle transazioni finanziarie – recente Provvedimento n. 47944 dell'Agenzia delle entrate</strong>, pubblicata il 2017-05-11, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione7.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-05-11).]]></excerpt:encoded>
+		<wp:post_id>315</wp:post_id>
+		<wp:post_date>2017-05-11 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-05-11 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>imposta-sulle-transazioni-finanziarie-recente-provvedimento-n-47944-dell-agenzia-delle-entrate</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Aggiornamenti relativi al contratto di sponsorizzazione dei beni culturali a seguito dell'entrata in vigore del D.lgs. 50/2016 – Possibile integrazione con campagne di fundraising e relativi benefici "Art Bonus"</title>
+		<link>https://www.anello.it/2017/03/28/aggiornamenti-relativi-al-contratto-di-sponsorizzazione-dei-beni-culturali-a-seguito-dellentrata-in-vigore-del-d-lgs-50-2016-possibile-integrazione-con-campagne-di-fundraising-e-re/</link>
+		<pubDate>Tue, 28 Mar 2017 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=316</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Aggiornamenti relativi al contratto di sponsorizzazione dei beni culturali a seguito dell'entrata in vigore del D.lgs. 50/2016 – Possibile integrazione con campagne di fundraising e relativi benefici "Art Bonus"</strong>, pubblicata il 2017-03-28, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione6-Sponsorizzazioni-pubbliche.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-03-28).]]></excerpt:encoded>
+		<wp:post_id>316</wp:post_id>
+		<wp:post_date>2017-03-28 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-03-28 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>aggiornamenti-relativi-al-contratto-di-sponsorizzazione-dei-beni-culturali-a-seguito-dell-entrata-in-vigore-del-d-lgs-50-2016-possibile-integrazione-con-campagne-di-fundraising-e-relativi-benefici-art-bonus</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Incentivi agli investimenti</title>
+		<link>https://www.anello.it/2017/03/07/incentivi-agli-investimenti/</link>
+		<pubDate>Tue, 07 Mar 2017 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=317</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Incentivi agli investimenti</strong>, pubblicata il 2017-03-07, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione5-Incentivi-investimenti.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-03-07).]]></excerpt:encoded>
+		<wp:post_id>317</wp:post_id>
+		<wp:post_date>2017-03-07 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-03-07 07:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>incentivi-agli-investimenti</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Riserve nel Nuovo Codice Appalti – sospensione dei lavori – anomalo andamento – giurisprudenza rilevante</title>
+		<link>https://www.anello.it/2017/02/24/riserve-nel-nuovo-codice-appalti-sospensione-dei-lavori-anomalo-andamento-giurisprudenza-rilevante/</link>
+		<pubDate>Fri, 24 Feb 2017 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=318</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Riserve nel Nuovo Codice Appalti – sospensione dei lavori – anomalo andamento – giurisprudenza rilevante</strong>, pubblicata il 2017-02-24, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione4-Riserve.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-02-24).]]></excerpt:encoded>
+		<wp:post_id>318</wp:post_id>
+		<wp:post_date>2017-02-24 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-02-24 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>riserve-nel-nuovo-codice-appalti-sospensione-dei-lavori-anomalo-andamento-giurisprudenza-rilevante</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Gruppo IVA</title>
+		<link>https://www.anello.it/2017/02/14/gruppo-iva/</link>
+		<pubDate>Tue, 14 Feb 2017 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=319</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Gruppo IVA</strong>, pubblicata il 2017-02-14, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione3-LeggediBilancio2017.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-02-14).]]></excerpt:encoded>
+		<wp:post_id>319</wp:post_id>
+		<wp:post_date>2017-02-14 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-02-14 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>gruppo-iva</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>La legge di bilancio</title>
+		<link>https://www.anello.it/2017/01/21/legge-di-stabilita-2017/</link>
+		<pubDate>Sat, 21 Jan 2017 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=320</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>La legge di bilancio</strong>, pubblicata il 2017-01-21, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n.-1-Legge-stabilita2017.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2017-01-21).]]></excerpt:encoded>
+		<wp:post_id>320</wp:post_id>
+		<wp:post_date>2017-01-21 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2017-01-21 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>la-legge-di-bilancio</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+	<item>
+		<title>Legge 11/12/2016 n. 232 "Bilancio di previsione dello Stato per l'anno finanziario 2017 e bilancio pluriennale per il triennio 2017-2019" (Legge di Bilancio 2017) – Incentivi agli investimenti di casse di previdenza e fondi pensione e Piani di Risparmio individuali</title>
+		<link>https://www.anello.it/2016/12/11/legge-di-bilancio-2017/</link>
+		<pubDate>Sun, 11 Dec 2016 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=321</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Di seguito la <strong>Legge 11/12/2016 n. 232 "Bilancio di previsione dello Stato per l'anno finanziario 2017 e bilancio pluriennale per il triennio 2017-2019" (Legge di Bilancio 2017) – Incentivi agli investimenti di casse di previdenza e fondi pensione e Piani di Risparmio individuali</strong>, pubblicata il 2016-12-11, con il documento integrale in PDF.</p><p><a class="btn btn--pill" href="https://eng.anello.it/wp-content/uploads/2018/04/Lettera-dinformazione-n.-2-Legge-di-Bilancio-2017-commi-88-114.pdf" target="_blank" rel="noopener">Scarica il PDF</a></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pubblicazione dello Studio Anello &amp; Partners (2016-12-11).]]></excerpt:encoded>
+		<wp:post_id>321</wp:post_id>
+		<wp:post_date>2016-12-11 09:00:00</wp:post_date>
+		<wp:post_date_gmt>2016-12-11 08:00:00</wp:post_date_gmt>
+		<wp:comment_status>open</wp:comment_status>
+		<wp:ping_status>open</wp:ping_status>
+		<wp:post_name>legge-11-12-2016-n-232-bilancio-di-previsione-dello-stato-per-l-anno-finanziario-2017-e-bilancio-pluriennale-per-il-triennio-2017-2019-legge-di-bilancio-2017-incentivi-agli-investimenti-di-casse-di-previdenza-e-fondi-pensione-e-piani-di-risparmio-individuali</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="pubblicazioni"><![CDATA[Pubblicazioni]]></category>
+	</item>
+
+	<item>
+		<title>Notizie &amp; Pubblicazioni</title>
+		<link>https://example.com/notizie-pubblicazioni/</link>
+		<pubDate>2018-01-01 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=10</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Le ultime novità normative, fiscali e societarie commentate dal nostro studio.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>10</wp:post_id>
+		<wp:post_date>2018-01-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2018-01-01 09:00:00</wp:post_date_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>notizie-pubblicazioni</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:meta>
+			<wp:meta_key>_wp_page_template</wp:meta_key>
+			<wp:meta_value>page-notizie-pubblicazioni.php</wp:meta_value>
+		</wp:meta>
+	</item>
+	<item>
+		<title>Aree di Attività</title>
+		<link>https://example.com/aree-di-attivita/</link>
+		<pubDate>2018-01-01 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=11</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Le aree di competenza dello studio, con i relativi approfondimenti.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>11</wp:post_id>
+		<wp:post_date>2018-01-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2018-01-01 09:00:00</wp:post_date_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>aree-di-attivita</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:meta>
+			<wp:meta_key>_wp_page_template</wp:meta_key>
+			<wp:meta_value>page-aree-di-attivita.php</wp:meta_value>
+		</wp:meta>
+	</item>
+	<item>
+		<title>Professionisti</title>
+		<link>https://example.com/i-professionisti/</link>
+		<pubDate>2018-01-01 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=13</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Avvocati e dottori commercialisti con una solida esperienza nei rispettivi settori.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>13</wp:post_id>
+		<wp:post_date>2018-01-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2018-01-01 09:00:00</wp:post_date_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>i-professionisti</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:meta>
+			<wp:meta_key>_wp_page_template</wp:meta_key>
+			<wp:meta_value>page-i-professionisti.php</wp:meta_value>
+		</wp:meta>
+	</item>
+	<item>
+		<title>Lo Studio</title>
+		<link>https://example.com/studio/</link>
+		<pubDate>2018-01-01 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=14</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Lo studio legale e tributario Anello &amp; Partners.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>14</wp:post_id>
+		<wp:post_date>2018-01-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2018-01-01 09:00:00</wp:post_date_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>studio</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:meta>
+			<wp:meta_key>_wp_page_template</wp:meta_key>
+			<wp:meta_value>page-chi-siamo.php</wp:meta_value>
+		</wp:meta>
+	</item>
+	<item>
+		<title>Lavora con noi</title>
+		<link>https://example.com/lavora-con-noi/</link>
+		<pubDate>2018-01-01 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=15</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Candidate le tue opportunità professionali presso lo Studio.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>15</wp:post_id>
+		<wp:post_date>2018-01-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2018-01-01 09:00:00</wp:post_date_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>lavora-con-noi</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:meta>
+			<wp:meta_key>_wp_page_template</wp:meta_key>
+			<wp:meta_value>page-lavora-con-noi.php</wp:meta_value>
+		</wp:meta>
+	</item>
+
+	<item>
+		<title>Società paritetiche e stallo decisionale: quando l&apos;equilibrio tra soci diventa un rischio per l&apos;impresa</title>
+		<link>https://example.com/societa-paritetiche-stallo-decisionale-deadlock/</link>
+		<pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[Studio Anello]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=322</guid>
+		<description></description>
+<content:encoded><![CDATA[[anello_firma]
+
+<p class="article-lead">La prevenzione del deadlock attraverso statuti, patti parasociali e strumenti di corporate governance.</p>
+
+[anello_figura]
+
+<div class="article-abstract">
+	<p class="article-abstract__label">Abstract</p>
+	<p class="article-abstract__text">Le società a partecipazione paritetica presentano peculiari criticità sul piano della governance, poiché l'equilibrio tra i soci può tradursi in situazioni di stallo decisionale (deadlock), compromettendo la continuità e l'operatività dell'impresa. Il contributo esamina i principali strumenti giuridici di prevenzione e superamento dello stallo, approfondendo il ruolo dello statuto e dei patti parasociali, la corretta individuazione dei presupposti di attivazione delle clausole antistallo (trigger event) e i meccanismi di risoluzione dei conflitti, tra cui casting vote, amministratore delegato on/off, simul stabunt simul cadent e two to hire, one to fire. Particolare attenzione è riservata al ricorso alle decisioni dei soci, all'intervento dell'arbitratore gestionale e alle clausole di separazione partecipativa, con specifico riferimento alla russian roulette. L'analisi evidenzia come un'attenta progettazione degli assetti societari costituisca non soltanto uno strumento di prevenzione del contenzioso, ma una scelta strategica essenziale per preservare l'equilibrio tra soci, garantire l'efficienza dei processi decisionali e tutelare il valore dell'impresa.</p>
+</div>
+
+<nav class="article-index" id="indice" aria-labelledby="article-index-title">
+	<p class="article-index__title" id="article-index-title">Indice</p>
+	<ol>
+		<li><a href="#sezione-1"><span class="article-index__num">01</span><span class="article-index__text">Il deadlock societario: dalla fisiologia del dissenso alla paralisi decisionale</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+		<li><a href="#sezione-2"><span class="article-index__num">02</span><span class="article-index__text">Statuto e patti parasociali: due livelli di tutela da coordinare</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+		<li><a href="#sezione-3"><span class="article-index__num">03</span><span class="article-index__text">La definizione dello stallo quale momento cruciale per la buona riuscita della clausola</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+		<li><a href="#sezione-4"><span class="article-index__num">04</span><span class="article-index__text">I rimedi interni alla governance: casting vote e amministratore delegato on/off</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+		<li><a href="#sezione-5"><span class="article-index__num">05</span><span class="article-index__text">Il superamento dello stallo attraverso la modifica degli equilibri amministrativi</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+		<li><a href="#sezione-6"><span class="article-index__num">06</span><span class="article-index__text">Il trasferimento della decisione ai soci o a un soggetto terzo</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+		<li><a href="#sezione-7"><span class="article-index__num">07</span><span class="article-index__text">Quando la prosecuzione del rapporto societario non è più possibile</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+		<li><a href="#sezione-8"><span class="article-index__num">08</span><span class="article-index__text">La prevenzione dello stallo come scelta strategica di governo societario</span><span class="article-index__arrow" aria-hidden="true">&rarr;</span></a></li>
+	</ol>
+</nav>
+
+
+<p>La costituzione di una società partecipata in misura paritetica rappresenta, frequentemente, il punto di incontro tra due iniziative imprenditoriali che intendono condividere investimenti, competenze e responsabilità, preservando un sostanziale equilibrio nei rapporti di potere.</p>
+<p>La ripartizione del capitale sociale in misura eguale risponde a un'esigenza comprensibile: assicurare a ciascun socio un'influenza equivalente sulle scelte strategiche dell'impresa, impedendo che uno possa unilateralmente imporre all'altro le proprie determinazioni. La parità proprietaria, tuttavia, non coincide necessariamente con la stabilità del governo societario. Proprio l'assenza di una maggioranza precostituita può trasformare il disaccordo tra soci in una situazione di paralisi decisionale, compromettendo la capacità della società di assumere deliberazioni essenziali per la prosecuzione dell'attività.</p>
+<p>Il problema assume particolare rilevanza nelle società a ristretta base partecipativa, nelle joint venture e nelle iniziative imprenditoriali fondate sull'apporto complementare di due soci, soprattutto quando l'equilibrio proprietario trova una corrispondente rappresentazione nell'organo amministrativo.</p>
+<p>In simili contesti, la prevenzione dello stallo non può essere affidata esclusivamente alla qualità dei rapporti personali tra i partecipanti. Richiede, piuttosto, una consapevole progettazione degli assetti di governance, capace di disciplinare il dissenso prima che esso si trasformi in un impedimento al funzionamento dell'impresa.</p>
+
+<h2 id="sezione-1"><span class="article-h2__num">01</span><span class="article-h2__text">Il deadlock societario: dalla fisiologia del dissenso alla paralisi decisionale</span></h2>
+<p>Nel linguaggio della contrattualistica societaria, il termine deadlock identifica una situazione nella quale l'organo assembleare o amministrativo non riesce ad assumere una determinata decisione per il mancato raggiungimento delle maggioranze richieste.</p>
+<p>Il fenomeno non riguarda esclusivamente le società partecipate al 50% da due soci. Può manifestarsi anche in compagini formalmente non paritetiche, quando particolari diritti amministrativi, quorum rafforzati o prerogative di veto determinino un sostanziale equilibrio dei poteri decisionali.</p>
+<p>Si consideri una S.r.l. partecipata per il 60% da un socio industriale e per il restante 40% da un investitore, al quale siano attribuiti diritti particolari ai sensi dell'art. 2468, terzo comma, c.c. Qualora determinate decisioni richiedano necessariamente il consenso dell'investitore, il socio di maggioranza potrebbe trovarsi nell'impossibilità di adottarle autonomamente.</p>
+<p>La distinzione evidenzia come lo stallo possa derivare tanto dalla struttura proprietaria quanto dalle regole convenzionali che disciplinano l'esercizio del potere societario.</p>
+<p>Non ogni divergenza, naturalmente, integra una situazione di deadlock giuridicamente rilevante. Il dissenso costituisce un elemento fisiologico della dialettica societaria; diviene patologico quando assume carattere persistente e impedisce l'adozione di decisioni necessarie al perseguimento dell'oggetto sociale. Sul piano normativo, le conseguenze possono essere particolarmente incisive. L'art. 2484, primo comma, n. 3, c.c. individua nell'impossibilità di funzionamento o nella continuata inattività dell'assemblea una causa di scioglimento delle società di capitali. La sua configurabilità richiede tuttavia una valutazione concreta della gravità e della persistenza della paralisi, non potendo essere ricondotta automaticamente a un isolato insuccesso deliberativo.</p>
+<p>Diversa è la situazione dello stallo consiliare, per il quale manca un'analoga previsione espressa. In presenza di una paralisi gestoria grave e persistente, possono tuttavia assumere rilievo, secondo le circostanze, la sopravvenuta impossibilità di conseguire l'oggetto sociale o eventuali cause convenzionali di scioglimento.</p>
+<p>La differenza impone di distinguere accuratamente il luogo in cui si manifesta il conflitto e le conseguenze che esso determina sull'effettiva operatività dell'impresa.</p>
+
+<p class="article-back"><a href="#indice">&uarr; Torna all&#8217;indice</a></p>
+
+<h2 id="sezione-2"><span class="article-h2__num">02</span><span class="article-h2__text">Statuto e patti parasociali: due livelli di tutela da coordinare</span></h2>
+<p>La prevenzione dello stallo decisionale si realizza principalmente attraverso l'introduzione di apposite clausole nello statuto sociale e nei patti parasociali. I due strumenti, pur potendo perseguire finalità complementari, operano su piani giuridici differenti. Le disposizioni statutarie concorrono a definire l'organizzazione della società e il funzionamento dei suoi organi, assumendo efficacia nell'ambito dell'ordinamento societario. I patti parasociali, invece, disciplinano rapporti obbligatori tra gli aderenti e, in linea generale, non incidono direttamente sulla validità delle deliberazioni assunte in loro violazione. La distinzione non è meramente teorica. Un accordo con il quale due soci si impegnino a esprimere un voto concorde può fondare una responsabilità contrattuale in caso di inadempimento, ma non è di per sé sufficiente a rendere invalida una deliberazione societaria adottata in difformità dal patto (per mancanza di efficacia reale dei patti parasociali). Per questa ragione, la scelta dello strumento deve dipendere dalla funzione concretamente perseguita.</p>
+<p>Le regole relative alla formazione delle deliberazioni, alla composizione degli organi e all'attivazione di determinati meccanismi decisionali trovano generalmente una collocazione più appropriata nello statuto. I patti parasociali risultano particolarmente utili per disciplinare obblighi di negoziazione, impegni di voto, trasferimenti partecipativi e procedure convenzionali di uscita. Occorre inoltre considerare i limiti di durata eventualmente applicabili ai patti, segnatamente quelli previsti dall'art. 2341-bis c.c., nel relativo ambito di applicazione. La soluzione più efficace è spesso rappresentata da una disciplina coordinata, nella quale statuto e accordi parasociali perseguano un disegno unitario, senza sovrapposizioni o contraddizioni.</p>
+
+<p class="article-back"><a href="#indice">&uarr; Torna all&#8217;indice</a></p>
+
+<h2 id="sezione-3"><span class="article-h2__num">03</span><span class="article-h2__text">La definizione dello stallo quale momento cruciale per la buona riuscita della clausola</span></h2>
+<p>La qualità di una clausola antistallo dipende, prima ancora che dal rimedio individuato, dalla precisione con cui viene definito il presupposto della sua attivazione. Nella prassi contrattuale tale presupposto è comunemente denominato trigger event. Previsioni fondate su espressioni generiche, quali il verificarsi di un contrasto insanabile o di un grave dissidio tra soci, rischiano di trasferire il conflitto dall'oggetto della decisione alla stessa possibilità di attivare il meccanismo antistallo. È pertanto preferibile individuare condizioni oggettive e verificabili.</p>
+<p>Lo statuto potrebbe, ad esempio, stabilire che il deadlock si configuri quando il consiglio di amministrazione non riesca a deliberare su una materia espressamente individuata, nonostante due riunioni consecutive regolarmente convocate entro un intervallo temporale predeterminato.</p>
+<p>Assume particolare importanza anche l'individuazione delle materie rilevanti: approvazione del budget, operazioni straordinarie, investimenti superiori a determinate soglie, assunzione di finanziamenti o nomina delle figure apicali, nel rispetto delle competenze inderogabili dei diversi organi sociali. La disciplina dovrebbe regolare altresì le astensioni, le assenze ingiustificate, le modalità di verbalizzazione del dissenso e i soggetti legittimati ad avviare la procedura. Non meno importante è prevedere una fase preliminare di confronto, attraverso un periodo di cooling-off oppure un meccanismo di escalation che rimetta la questione a interlocutori diversi da quelli coinvolti nel contrasto originario. L'obiettivo non è anticipare artificialmente l'insorgenza dello stallo, ma distinguere il dissenso contingente dalla paralisi effettiva, evitando che uno strumento di tutela divenga un mezzo di pressione negoziale.</p>
+
+<p class="article-back"><a href="#indice">&uarr; Torna all&#8217;indice</a></p>
+
+<h2 id="sezione-4"><span class="article-h2__num">04</span><span class="article-h2__text">I rimedi interni alla governance: casting vote e amministratore delegato on/off</span></h2>
+<p>Una prima categoria di strumenti mira a risolvere il conflitto preservando l'assetto amministrativo esistente. Tra questi assume rilievo il casting vote, mediante il quale viene attribuita prevalenza, in caso di parità, al voto di un determinato amministratore, frequentemente individuato nel presidente del consiglio. Nelle S.p.a. il meccanismo trova fondamento nell'autonomia statutaria riconosciuta dall'art. 2388, secondo comma, c.c., che consente di derogare alla regola ordinaria della maggioranza assoluta dei presenti.</p>
+<p>La sua ammissibilità trova riscontro anche negli orientamenti notarili, tra cui la massima n. 195 del Consiglio Notarile di Milano. Restano tuttavia profili applicativi delicati, soprattutto quando il voto prevalente sia attribuito nell'ambito di un consiglio composto da due soli amministratori, con il rischio di una sostanziale concentrazione del potere decisionale.</p>
+<p>Sul piano operativo, la clausola può essere circoscritta a specifiche materie oppure prevedere l'alternanza del potere dirimente tra amministratori espressione dei diversi soci, secondo il modello del rotating casting vote.</p>
+<p>Una soluzione distinta è rappresentata dall'amministratore delegato cosiddetto on/off. In questo modello, determinate attribuzioni gestorie diventano esercitabili soltanto al verificarsi di uno stallo formalmente accertato, consentendo di superare temporaneamente l'impasse senza modificare stabilmente gli equilibri dell'organo collegiale. Il ricorso a tale tecnica richiede tuttavia particolare attenzione nella definizione delle deleghe, dei relativi limiti e delle condizioni di attivazione e cessazione, nel rispetto dell'art. 2381 c.c. e delle competenze inderogabili dell'organo amministrativo.</p>
+<p>Il punto critico di questi meccanismi risiede nella necessità di conciliare l'efficienza decisionale con l'equilibrio di poteri originariamente voluto dai soci. Un rimedio che attribuisca sistematicamente prevalenza a una sola parte rischia, infatti, di alterare proprio quell'assetto paritetico che la struttura societaria intendeva garantire.</p>
+
+<p class="article-back"><a href="#indice">&uarr; Torna all&#8217;indice</a></p>
+
+<h2 id="sezione-5"><span class="article-h2__num">05</span><span class="article-h2__text">Il superamento dello stallo attraverso la modifica degli equilibri amministrativi</span></h2>
+<p>Un diverso approccio consiste nell'intervenire sulla composizione dell'organo amministrativo.</p>
+<p>Particolarmente significativa è la clausola simul stabunt simul cadent, che collega alla cessazione di uno o più amministratori, secondo le condizioni statutarie, la decadenza dell'intero consiglio. La disciplina della sostituzione degli amministratori nelle S.p.A. è stata recentemente riorganizzata dal d.lgs. 27 marzo 2026, n. 47. Dal 29 aprile 2026, per le società organizzate secondo il sistema con collegio sindacale, il riferimento è l'art. 2396-undecies, 4° co. c.c., che ha ripreso la disciplina precedentemente contenuta nell'abrogato art. 2386 c.c. (“Se particolari disposizioni dello statuto prevedono che a seguito della cessazione di taluni amministratori cessi l'intero consiglio, l'assemblea per la nomina del nuovo consiglio è convocata d'urgenza dagli amministratori rimasti in carica”). In altri termini, questa clausola svolge una funzione preventiva, consistente nella possibilità che la cessazione di alcuni componenti determini il rinnovo dell'intero organo può incentivare la ricerca di soluzioni condivise.</p>
+<p>Non si tratta, tuttavia, di un potere liberamente utilizzabile per estromettere amministratori non graditi. La Corte di Cassazione, con ordinanza 28 maggio 2025, n. 14268, ha ribadito la legittimità della clausola nell'ambito delle S.p.a., riconoscendone la compatibilità anche con il sistema dualistico e individuando nei doveri di buona fede, lealtà e correttezza il limite al suo utilizzo strumentale. La pronuncia, resa nel vigore della precedente disciplina, conserva rilievo interpretativo in considerazione della continuità sostanziale delle previsioni relative al meccanismo decadenziale.</p>
+<p>Sul piano negoziale occorre inoltre disciplinare la gestione interinale, i poteri esercitabili nella fase di sostituzione e le modalità di ricostituzione dell'organo. Di matrice anglosassone è invece il modello two to hire, one to fire, fondato sulla nomina condivisa degli amministratori e sulla possibilità che ciascun socio, secondo un meccanismo opportunamente strutturato, possa provocare la cessazione di uno o più componenti. La sua trasposizione nell'ordinamento italiano non può tuttavia prescindere dalle competenze inderogabili degli organi societari in materia di nomina e revoca. Occorre pertanto distinguere gli obblighi di voto convenzionalmente assunti dai soci dall'effettivo esercizio del potere di revoca, verificando altresì la compatibilità delle eventuali prerogative statutarie con il tipo societario. Soprattutto, il sistema non elimina necessariamente lo stallo: qualora la nomina dei sostituti richieda nuovamente l'accordo dei soci, il conflitto potrebbe semplicemente ripresentarsi.</p>
+
+<p class="article-back"><a href="#indice">&uarr; Torna all&#8217;indice</a></p>
+
+<h2 id="sezione-6"><span class="article-h2__num">06</span><span class="article-h2__text">Il trasferimento della decisione ai soci o a un soggetto terzo</span></h2>
+<p>Nelle società a responsabilità limitata, un'ulteriore possibilità consiste nel rimettere ai soci la questione rimasta irrisolta nell'organo amministrativo. Il riferimento è l'art. 2479, primo comma, c.c., che consente di sottoporre alla decisione dei soci determinati argomenti, ferma la necessità di rispettare le competenze riservate agli amministratori, anche ai sensi degli artt. 2475 e 2086 c.c. La cosiddetta provocatio ad populum può risultare efficace quando la composizione dell'organo amministrativo non rifletta integralmente gli equilibri decisionali della compagine sociale. Diversamente, nelle società rigidamente paritetiche, il trasferimento della decisione all'assemblea potrebbe limitarsi a spostare il conflitto da un organo all'altro.</p>
+<p>Una soluzione alternativa è offerta dall'art. 838-quinquies c.p.c., che consente agli atti costitutivi delle S.r.l. e delle società di persone di deferire a uno o più terzi i contrasti tra soggetti titolari del potere amministrativo. La disposizione contempla altresì la possibilità di prevedere un reclamo davanti a un collegio e di attribuire al soggetto designato il potere di fornire indicazioni vincolanti anche sulle questioni collegate. La decisione rimane soggetta al regime di impugnazione richiamato dall'art. 1349, secondo comma, c.c. L'intervento del terzo non deve tuttavia essere confuso con una generalizzata sostituzione dell'organo amministrativo nelle proprie funzioni e responsabilità. L'efficacia della previsione dipende dalla corretta delimitazione del contrasto deferibile, dai criteri di individuazione del terzo e dalla regolamentazione del procedimento decisionale.</p>
+
+<p class="article-back"><a href="#indice">&uarr; Torna all&#8217;indice</a></p>
+
+<h2 id="sezione-7"><span class="article-h2__num">07</span><span class="article-h2__text">Quando la prosecuzione del rapporto societario non è più possibile</span></h2>
+<p>Non tutti gli stalli possono essere risolti preservando l'originaria compagine sociale. Talvolta il conflitto manifesta una divergenza strategica irreversibile, tale da rendere preferibile la separazione tra i soci rispetto alla prosecuzione forzata del rapporto. In tale prospettiva assumono rilevanza le clausole buy-sell, che disciplinano convenzionalmente l'acquisto della partecipazione di un socio da parte dell'altro. Tra queste, particolare interesse riveste la russian roulette clause, attraverso la quale un socio può formulare una proposta di acquisto della partecipazione altrui a un determinato prezzo, lasciando alla controparte la possibilità alternativa di acquistare, alle medesime condizioni economiche, la partecipazione del proponente. La Corte di Cassazione, con sentenza 25 luglio 2023, n. 22375, ha riconosciuto la validità di tale meccanismo nell'ambito di un patto parasociale, valorizzandone la funzione di prevenzione della paralisi societaria e la reciprocità delle alternative offerte ai partecipanti.</p>
+<p>I Giudici di legittimità hanno altresì escluso, rispetto alla fattispecie esaminata, l'applicazione analogica dei criteri di equa valorizzazione previsti dagli artt. 2437-ter e 2437-sexies c.c., in considerazione della posizione del socio destinatario della proposta, al quale rimane riconosciuta la facoltà alternativa di acquisto. La portata della pronuncia deve pertanto essere ricondotta alla specifica struttura negoziale esaminata, senza ricavarne un'indifferenziata legittimazione di qualsiasi meccanismo di liquidazione forzosa delle partecipazioni.</p>
+<p>Resta comunque essenziale valutare l'effettiva simmetria della clausola, le condizioni patrimoniali dei soci, le modalità di pagamento e i possibili utilizzi opportunistici.</p>
+<p>Una parità puramente formale tra le alternative contrattuali non garantisce necessariamente un equilibrio economico sostanziale.</p>
+
+<p class="article-back"><a href="#indice">&uarr; Torna all&#8217;indice</a></p>
+
+<h2 id="sezione-8"><span class="article-h2__num">08</span><span class="article-h2__text">La prevenzione dello stallo come scelta strategica di governo societario</span></h2>
+<p>La disciplina delle situazioni di deadlock non dovrebbe essere considerata un insieme di rimedi eccezionali da utilizzare soltanto quando il rapporto tra soci sia ormai compromesso. Al contrario, essa costituisce parte integrante della progettazione degli assetti societari. La scelta tra attribuzione di un voto prevalente, ridefinizione dell'organo amministrativo, intervento di terzi o separazione partecipativa presuppone una valutazione degli interessi coinvolti, delle caratteristiche dell'impresa e del concreto equilibrio negoziale tra i soci. Occorre soprattutto evitare che la previsione di una clausola antistallo introduca un incentivo alla provocazione artificiosa del conflitto o attribuisca a uno dei partecipanti un vantaggio incompatibile con l'assetto originariamente concordato. La finalità ultima non consiste nell'assicurare che una decisione venga comunque adottata, ma nel garantire che il processo decisionale rimanga funzionale all'interesse sociale. Una governance efficiente non è quella che elimina il dissenso, ma quella che impedisce al dissenso di compromettere la continuità dell'impresa.</p>
+<p>È in questa prospettiva che la tecnica statutaria e la contrattualistica parasociale assumono un valore autenticamente strategico: non semplici strumenti di composizione del conflitto, ma presidi destinati a preservare, nel tempo, l'equilibrio dei rapporti societari e il valore economico dell'iniziativa comune.</p>
+
+<div class="article-attachment">
+	<p class="article-attachment__text">L'articolo completo &egrave; disponibile anche in versione PDF.</p>
+	[anello_pdf file="assets/documenti/2026-11-02-societa-paritetiche-deadlock.pdf" file_en="assets/documenti/2026-11-02-societa-paritetiche-deadlock-en.pdf" label="Scarica l'articolo in PDF"]
+</div>
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[Le società a partecipazione paritetica presentano peculiari criticità sul piano della governance, poiché l'equilibrio tra i soci può tradursi in situazioni di stallo decisionale (deadlock), compromettendo la continuità e l'operatività dell'impresa. Il contributo esamina i principali strumenti giuridici di prevenzione e superamento dello stallo.]]></excerpt:encoded>
+		<wp:post_id>322</wp:post_id>
+		<wp:post_date>2026-11-02 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-11-02 09:00:00</wp:post_date_gmt>
+		<wp:comment_status>closed</wp:comment_status>
+		<wp:ping_status>closed</wp:ping_status>
+		<wp:post_name>societa-paritetiche-stallo-decisionale-deadlock</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>post</wp:post_type>
+		<wp:post_password></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="notizie"><![CDATA[Notizie]]></category>
+	</item>
+
+</channel>
+</rss>
